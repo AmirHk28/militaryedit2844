@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>مرجع جنگنده‌های مدرن</title>
+  <meta name="description" content="سایتی برای معرفی و نمایش جنگنده‌های مدرن دنیا — طراحی مدرن و رنگ‌بندی طوسی، سیاه و سفید." />
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --text: #f2f2f2;
+      --gray: #bfbfbf;
+      --accent: #333;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, #111, #222);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+    .logo img {
+      height: 60px;
+      border-radius: 8px;
+    }
+    nav a {
+      color: var(--gray);
+      text-decoration: none;
+      margin-left: 16px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: var(--text);
+    }
+    .hero {
+      position: relative;
+      text-align: center;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/7/77/RAF_F-35B_integration_flying_training_with_USAF_B-2_30092019_-_4.jpg') center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+    .hero h1 {
+      background: rgba(0,0,0,0.6);
+      padding: 20px 40px;
+      border-radius: 10px;
+      font-size: 2rem;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      border-right: 4px solid var(--gray);
+      padding-right: 8px;
+    }
+    .gallery, .articles {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .gallery img, .article img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover, .article img:hover {
+      transform: scale(1.05);
+    }
+    .article {
+      background: #1a1a1a;
+      padding: 16px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    }
+    .article h3 {
+      margin: 0 0 8px;
+    }
+    .article p {
+      color: var(--gray);
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      color: var(--gray);
+      padding: 20px;
+      margin-top: 40px;
+    }
+    .about, .contact, .new-article {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+      margin-bottom: 20px;
+    }
+    input, textarea {
+      width: 100%;
+      margin-top: 8px;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #2a2a2a;
+      color: white;
+    }
+    button {
+      background: #333;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+    button:hover { background: #444; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://i0.wp.com/www.flyajetfighter.com/wp-content/uploads/2025/05/aerodynamique-avion-de-chasse.jpg?ssl=1" alt="لوگوی جنگنده" />
+    </div>
+    <nav>
+      <a href="#home">خانه</a>
+      <a href="#gallery">گالری</a>
+      <a href="#articles">مقالات</a>
+      <a href="#about">درباره ما</a>
+      <a href="#contact">تماس</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>مرجع جنگنده‌های مدرن دنیا</h1>
+  </section>
+
+  <section id="gallery">
+    <h2>گالری تصاویر</h2>
+    <div class="gallery">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/db/33dog-f-15-1.jpg" alt="F-15" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/F22_Training_Formation.jpg" alt="F-22 Formation" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/F-18A_Hornet_Kfir_and_F-5E_aircraft_during_air_combat_maneuvering_1989.jpg" alt="F-18 Hornet" />
+      <img src="https://media.defense.gov/2024/Oct/31/2003575771/1200/1200/0/251031-F-ZT530-7704.JPG" alt="Modern Jet" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/77/RAF_F-35B_integration_flying_training_with_USAF_B-2_30092019_-_4.jpg" alt="F-35 Lightning II" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/F-117_Nighthawk_Front.jpg/330px-F-117_Nighthawk_Front.jpg" alt="F-117 Stealth" />
+    </div>
+  </section>
+
+  <section id="articles">
+    <h2>مقالات</h2>
+    <div class="articles" id="articles-container">
+      <div class="article">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/db/33dog-f-15-1.jpg" alt="F-15 Article" />
+        <h3>تاریخچه F-15</h3>
+        <p>نگاهی به توسعه و استفاده‌های مختلف جنگنده F-15 در طول تاریخ.</p>
+      </div>
+      <div class="article">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/F22_Training_Formation.jpg" alt="F-22 Article" />
+        <h3>بررسی F-22 Raptor</h3>
+        <p>F-22 Raptor یکی از پیشرفته‌ترین جنگنده‌های نسل پنجم جهان است که برای برتری هوایی طراحی شده. این جنگنده با قابلیت‌های پنهانکاری، مانور بالا و سیستم‌های الکترونیکی پیشرفته، نقش حیاتی در ماموریت‌های دفاعی و تهاجمی دارد. F-22 توانایی پرواز با سرعت ماخ 2 و مانورهای پیچیده را دارد و یکی از نمادهای فناوری هوایی مدرن آمریکا به شمار می‌رود.</p>
+      </div>
+      <div class="article">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/F-18A_Hornet_Kfir_and_F-5E_aircraft_during_air_combat_maneuvering_1989.jpg" alt="F-18 Article" />
+        <h3>F-18 Hornet و عملیات‌های موفق</h3>
+        <p>مروری بر عملیات‌ها و نقش جنگنده F-18 در نیروی هوایی.</p>
+      </div>
+    </div>
+
+    <div class="new-article">
+      <h3>افزودن مقاله جدید</h3>
+      <form id="new-article-form">
+        <label>عنوان مقاله:</label>
+        <input type="text" id="article-title" required />
+        <label>خلاصه مقاله:</label>
+        <textarea id="article-summary" rows="3" required></textarea>
+        <label>لینک تصویر:</label>
+        <input type="text" id="article-image" placeholder="https://example.com/image.jpg" required />
+        <button type="submit">افزودن مقاله</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>درباره ما</h2>
+    <div class="about">
+      <p>ما مرجعی برای معرفی و تحلیل جنگنده‌های مدرن در سراسر دنیا هستیم. هدف ما ارائه اطلاعات عمومی، تاریخی و فناورانه درباره پرنده‌های نظامی بدون ورود به جزئیات فنی یا اطلاعات
